@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
       "lastSolvedAt": "2026-12-16T17:06:36.084Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-16T17:06:45.200Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:06:36.084Z"
+  "lastSynced": "2026-12-16T17:06:45.200Z"
 }
