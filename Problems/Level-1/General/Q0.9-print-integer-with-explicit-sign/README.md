@@ -3,7 +3,7 @@
 - **Difficulty:** Easy
 - **Category:** General
 - **Level:** Level 1
-- **Language:** c
+- **Language:** java
 - **Synced From:** SEEDit Mobile (https://seedit.site)
 
 ## Problem
