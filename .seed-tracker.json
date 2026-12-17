@@ -79,8 +79,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-17T15:35:31.234Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
+      "lastSolvedAt": "2026-12-17T15:37:30.184Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:35:31.234Z"
+  "lastSynced": "2026-12-17T15:37:30.184Z"
 }
