@@ -46,12 +46,13 @@
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
-      "language": "c",
+      "language": "java",
       "languages": [
-        "c"
+        "c",
+        "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-16T17:06:45.200Z"
+      "lastSolvedAt": "2026-12-17T15:35:27.341Z"
     },
     "Q0.5": {
       "questionId": "Q0.5",
@@ -68,5 +69,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:06:50.954Z"
+  "lastSynced": "2026-12-17T15:35:27.341Z"
 }
