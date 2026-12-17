@@ -46,12 +46,13 @@
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
-      "language": "c",
+      "language": "java",
       "languages": [
-        "c"
+        "c",
+        "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-16T17:06:45.200Z"
+      "lastSolvedAt": "2026-12-17T15:35:27.341Z"
     },
     "Q0.5": {
       "questionId": "Q0.5",
@@ -66,9 +67,9 @@
       "folderPath": "Problems/Level-1/General/Q0.5-read-and-print-integer",
       "lastSolvedAt": "2026-12-16T17:06:50.954Z"
     },
-    "Q0.14": {
-      "questionId": "Q0.14",
-      "title": "ASCII Code to Character",
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -76,10 +77,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
-      "lastSolvedAt": "2026-12-17T15:35:28.991Z"
+      "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T15:35:31.234Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:35:28.991Z"
+  "lastSynced": "2026-12-17T15:35:31.234Z"
 }
