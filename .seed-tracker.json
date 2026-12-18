@@ -92,8 +92,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-17T15:37:30.184Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T16:54:58.455Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:37:42.540Z"
+  "lastSynced": "2026-12-18T16:54:58.455Z"
 }
