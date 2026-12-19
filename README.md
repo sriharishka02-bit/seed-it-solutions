@@ -16,12 +16,12 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-19 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-19 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 | 2026-12-19 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-19 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
-| 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | c | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
