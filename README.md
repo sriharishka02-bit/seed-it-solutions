@@ -16,8 +16,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-19 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
-| 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
