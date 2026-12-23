@@ -8,15 +8,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ### Languages Breakdown
 
-- **JAVA**: 14 solutions
+- **JAVA**: 13 solutions
+- **C**: 3 solutions
 - **PYTHON**: 2 solutions
-- **C**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
+| 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | c | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
 | 2026-12-22 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) |
 | 2026-12-22 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-19 | [Q0.46 - Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.46-classify-character-type) |
@@ -57,7 +57,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.48 — Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) `Easy` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · java
-- [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
+- [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · c
 
 </details>
 
