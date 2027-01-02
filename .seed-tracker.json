@@ -417,8 +417,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.228-second-largest-element-in-array",
       "lastSolvedAt": "2027-01-01T16:16:51.066Z"
+    },
+    "Q0.290": {
+      "questionId": "Q0.290",
+      "title": "Armstrong Number Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.290-armstrong-number-check",
+      "lastSolvedAt": "2027-01-02T02:16:44.740Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T02:16:34.728Z"
+  "lastSynced": "2027-01-02T02:16:44.740Z"
 }
