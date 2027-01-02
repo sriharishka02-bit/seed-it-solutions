@@ -16,10 +16,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
 | 2027-01-02 | [Q0.228 - Second Largest Element in Array](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) |
 | 2027-01-02 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-02 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
-| 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-30 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
