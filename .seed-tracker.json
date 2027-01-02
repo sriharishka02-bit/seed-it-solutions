@@ -430,8 +430,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.290-armstrong-number-check",
       "lastSolvedAt": "2027-01-02T02:16:44.740Z"
+    },
+    "Q0.209": {
+      "questionId": "Q0.209",
+      "title": "Check Happy Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.209-check-happy-number",
+      "lastSolvedAt": "2027-01-02T02:55:39.180Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T02:55:31.857Z"
+  "lastSynced": "2027-01-02T02:55:39.180Z"
 }
